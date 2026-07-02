@@ -1,0 +1,2252 @@
+{
+    "Result": {
+        "CaseTypes": [
+            {
+                "CaseTypeId": "none",
+                "CaseTypeName": "--Select Type--",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 3
+            },
+            {
+                "CaseTypeId": "none",
+                "CaseTypeName": "--Select License Type--",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "none",
+                "CaseTypeName": "--Select Request Type--",
+                "CategoryObjectId": 6,
+                "CategoryObjectName": "REQUEST",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "none",
+                "CaseTypeName": "--Select Case Type--",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "CODECASE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "none",
+                "CaseTypeName": "--Select Inspection Type--",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "INSPECTION",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "none",
+                "CaseTypeName": "--Select Plan Type--",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "none",
+                "CaseTypeName": "--Select Permit Type--",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "8044b42f-6494-4dbf-89ab-0da55ffd7698_N/A",
+                "CaseTypeName": "Abandonment - N/A",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "743b21e1-b419-4600-9263-e5c02224201d_412c1345-9828-4cc5-b01f-f1f173ccc7bb",
+                "CaseTypeName": "Accommodation and Food Services - In Jurisdiction",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "743b21e1-b419-4600-9263-e5c02224201d_bf021940-07ed-4614-89fe-c91fd0d17f55",
+                "CaseTypeName": "Accommodation and Food Services - Out of Jurisdiction",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "a3f4dbfb-5112-4163-bf75-05864d319ae4_412c1345-9828-4cc5-b01f-f1f173ccc7bb",
+                "CaseTypeName": "Admin, Support, Waste Mgmt, Remediation Services  - In Jurisdiction",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "a3f4dbfb-5112-4163-bf75-05864d319ae4_bf021940-07ed-4614-89fe-c91fd0d17f55",
+                "CaseTypeName": "Admin, Support, Waste Mgmt, Remediation Services  - Out of Jurisdiction",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "f935f839-9e0d-4a1a-b25e-43facc5d0306_412c1345-9828-4cc5-b01f-f1f173ccc7bb",
+                "CaseTypeName": "Agriculture, Forestry, Fishing and Hunting - In Jurisdiction",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "f935f839-9e0d-4a1a-b25e-43facc5d0306_bf021940-07ed-4614-89fe-c91fd0d17f55",
+                "CaseTypeName": "Agriculture, Forestry, Fishing and Hunting - Out of Jurisdiction",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "5f1f382c-6ac0-451c-8caa-ca4d1d0bf3b0_9bba585e-9a30-413a-a38a-4e05f3a10ed5",
+                "CaseTypeName": "Alcoholic Beverages",
+                "CategoryObjectId": 4,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "5f1f382c-6ac0-451c-8caa-ca4d1d0bf3b0_b0501e08-d582-42da-a6f1-6813e22fa751",
+                "CaseTypeName": "Alcoholic Beverages - Beer Wholesale",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "5f1f382c-6ac0-451c-8caa-ca4d1d0bf3b0_e7dffb46-60df-4979-9b59-0392cb6c0b3c",
+                "CaseTypeName": "Alcoholic Beverages - Beer/Liquor Pouring",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "5f1f382c-6ac0-451c-8caa-ca4d1d0bf3b0_05bb59c0-1100-4b83-88a2-e4c6533428e1",
+                "CaseTypeName": "Alcoholic Beverages - Beer/Liquor Retail",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "5f1f382c-6ac0-451c-8caa-ca4d1d0bf3b0_08bd1911-382f-4f05-bdd6-0b109c3b435d",
+                "CaseTypeName": "Alcoholic Beverages - Liquor Wholesale",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "5f1f382c-6ac0-451c-8caa-ca4d1d0bf3b0_4499942c-3148-5790-3008-232c97145e71",
+                "CaseTypeName": "Alcoholic Beverages - Sunday Sales Retail",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "960ecbd2-5dc8-4395-9f33-f3f1a9b6dd38_N/A",
+                "CaseTypeName": "Annexation - N/A",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "09f50b23-bc27-44ac-bace-fa289ff22b29_412c1345-9828-4cc5-b01f-f1f173ccc7bb",
+                "CaseTypeName": "Arts, Entertainment, and Recreation - In Jurisdiction",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "09f50b23-bc27-44ac-bace-fa289ff22b29_bf021940-07ed-4614-89fe-c91fd0d17f55",
+                "CaseTypeName": "Arts, Entertainment, and Recreation - Out of Jurisdiction",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "4ba37fb6-8685-4e70-a1b8-1fcef50d788a_7f1ae6b2-ed64-4fad-895e-86f9b33fb86f",
+                "CaseTypeName": "Building (Commercial) - Garage",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "4ba37fb6-8685-4e70-a1b8-1fcef50d788a_1504c160-399e-471f-a9f5-abd1caf67aab",
+                "CaseTypeName": "Building (Commercial) - Irrigation Well",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "4ba37fb6-8685-4e70-a1b8-1fcef50d788a_1fd4ebcd-85b5-cba6-ab0e-8aae8e0da0ff",
+                "CaseTypeName": "Building (Commercial) - Solar Panels",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "4ba37fb6-8685-4e70-a1b8-1fcef50d788a_93ebe860-6b4e-4496-8f0c-317d3056647f",
+                "CaseTypeName": "Building (Commercial) - Storage",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "66010873-643c-4ee3-a845-ab7779a332c6_613943da-0096-4962-927a-fa240aebf2c4",
+                "CaseTypeName": "Building (Legacy) - Foundation",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "d69c5ca6-243f-4b65-9179-f7cc54f6b384_1b63dabf-6398-4c73-8674-936b92fae874",
+                "CaseTypeName": "Building (Residential) - Miscellaneous - Legacy",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "d69c5ca6-243f-4b65-9179-f7cc54f6b384_b3332225-d551-4129-9bf0-4c74c7f62432",
+                "CaseTypeName": "Building (Residential) - Res Addition/Alteration/Repair/ - Legacy",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "d69c5ca6-243f-4b65-9179-f7cc54f6b384_1fd4ebcd-85b5-cba6-ab0e-8aae8e0da0ff",
+                "CaseTypeName": "Building (Residential) - Solar Panels",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "d248e8e6-1dae-420c-8b74-f3b419f35a61_2b5056d7-25fb-497b-9e99-bcb8bc65a05d",
+                "CaseTypeName": "Business License Review - Business License Review",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "d248e8e6-1dae-420c-8b74-f3b419f35a61_483abebe-2287-4680-9270-b21884b8b899",
+                "CaseTypeName": "Business License Review - Occupational Tax",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "d248e8e6-1dae-420c-8b74-f3b419f35a61_1a43d498-ca92-47af-b3a8-4242dc3da564",
+                "CaseTypeName": "Business License Review - Occupational Tax Seasonal",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "d248e8e6-1dae-420c-8b74-f3b419f35a61_32208a83-7321-4104-82b5-7e5ef53eb4d8",
+                "CaseTypeName": "Business License Review - Special Events",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "d248e8e6-1dae-420c-8b74-f3b419f35a61_cca968df-a6db-4829-8327-51d99672b397",
+                "CaseTypeName": "Business License Review - Sunday Sales & Alcoholic Beverages",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "e68ac550-9867-4f0e-a1e3-46512016b2ba_N/A",
+                "CaseTypeName": "CEQA - N/A",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "eeb48252-b580-4b72-9a33-2af08fe1189c_a14b1051-99b2-40a4-8e0b-dc103cd12d2b",
+                "CaseTypeName": "Certificate of Occupancy - Certificate of Occupancy",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "eeb48252-b580-4b72-9a33-2af08fe1189c_d2f5e924-ecf0-4d45-bfcd-49e7679a8ba6",
+                "CaseTypeName": "Certificate of Occupancy - Temporary Certificate of Occupancy",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "14e2b30d-f042-42b4-9716-6e5b6ebe0f59_d077af27-c2a7-424d-a0c4-fb580f0b0188",
+                "CaseTypeName": "COA - Isle of Hope Missionary Baptist Church",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "14e2b30d-f042-42b4-9716-6e5b6ebe0f59_1f4aeacc-e353-4253-ba85-95423e8486cc",
+                "CaseTypeName": "COA - Maridon Property",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "14e2b30d-f042-42b4-9716-6e5b6ebe0f59_43413666-e958-4e79-97b0-34b2401a6c1b",
+                "CaseTypeName": "COA - New Ogeechee Baptist Church",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "14e2b30d-f042-42b4-9716-6e5b6ebe0f59_e093e87a-deb9-4106-9e01-5848e44696bc",
+                "CaseTypeName": "COA - None of the Above",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "14e2b30d-f042-42b4-9716-6e5b6ebe0f59_740478bc-f95d-4af9-bc7e-425533bb59ac",
+                "CaseTypeName": "COA - Pennyworth Island Historic District ",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "14e2b30d-f042-42b4-9716-6e5b6ebe0f59_8877df79-aae1-4cc4-8d75-4e45cc1a169e",
+                "CaseTypeName": "COA - Pin Point Historic District ",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "4ba37fb6-8685-4e70-a1b8-1fcef50d788a_660ceae6-81da-4f1d-9f9f-22a6fc5019b0",
+                "CaseTypeName": "Commercial - Addition",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "4ba37fb6-8685-4e70-a1b8-1fcef50d788a_2436445c-a11d-4a57-954f-2b99d322245b",
+                "CaseTypeName": "Commercial - Air Curtain Destructor",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "4ba37fb6-8685-4e70-a1b8-1fcef50d788a_cebadef9-2c52-432a-8be4-9b92a06f073f",
+                "CaseTypeName": "Commercial - Antenna",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "4ba37fb6-8685-4e70-a1b8-1fcef50d788a_a3cbcaeb-1fde-46ab-8ae2-5f1e6e59c1a7",
+                "CaseTypeName": "Commercial - DCA Office",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "4ba37fb6-8685-4e70-a1b8-1fcef50d788a_df3cf097-6004-4847-9278-04e9d7ca7c6c",
+                "CaseTypeName": "Commercial - Demolition",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "4ba37fb6-8685-4e70-a1b8-1fcef50d788a_361af037-4f97-4d00-ba03-dc1d86180772",
+                "CaseTypeName": "Commercial - Dock",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "4ba37fb6-8685-4e70-a1b8-1fcef50d788a_780fc589-07b4-4f44-8e6f-10e8d2bd1e71",
+                "CaseTypeName": "Commercial - Electrical",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "4ba37fb6-8685-4e70-a1b8-1fcef50d788a_63c58e2f-44c0-4ed3-93c5-0f7f3ad63900",
+                "CaseTypeName": "Commercial - Fence",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "4ba37fb6-8685-4e70-a1b8-1fcef50d788a_613943da-0096-4962-927a-fa240aebf2c4",
+                "CaseTypeName": "Commercial - Foundation",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "4ba37fb6-8685-4e70-a1b8-1fcef50d788a_1270782b-1b50-439d-a22d-ead084c73e2a",
+                "CaseTypeName": "Commercial - Mechanical",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "4ba37fb6-8685-4e70-a1b8-1fcef50d788a_1b63dabf-6398-4c73-8674-936b92fae874",
+                "CaseTypeName": "Commercial - Miscellaneous",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "4ba37fb6-8685-4e70-a1b8-1fcef50d788a_20379427-73a5-4ce6-a4e3-d94d3b3053f9",
+                "CaseTypeName": "Commercial - New",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "4ba37fb6-8685-4e70-a1b8-1fcef50d788a_e1d0babd-36bd-472f-bbf9-50dc60475fd1",
+                "CaseTypeName": "Commercial - Plumbing",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "4ba37fb6-8685-4e70-a1b8-1fcef50d788a_02728c34-e12b-419f-a4ed-52639f625810",
+                "CaseTypeName": "Commercial - Roofing",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "4ba37fb6-8685-4e70-a1b8-1fcef50d788a_b43fe2d5-c3bd-4fdb-8264-5ce385b8fda3",
+                "CaseTypeName": "Commercial - Shell Only",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "4ba37fb6-8685-4e70-a1b8-1fcef50d788a_a848f7b2-fd35-4acd-a08c-dd328067d7c9",
+                "CaseTypeName": "Commercial - Swimming Pool",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "4ba37fb6-8685-4e70-a1b8-1fcef50d788a_f7e7f93d-cb85-495c-b845-b04a05a5ff90",
+                "CaseTypeName": "Commercial - Warehouse",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "4ba37fb6-8685-4e70-a1b8-1fcef50d788a_dd7fd58e-2a2a-420a-bc5f-5d203755b768",
+                "CaseTypeName": "Commercial - Water Well",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "ea2eb18a-1d6d-4ff0-b5f6-7c97573c7d1d_412c1345-9828-4cc5-b01f-f1f173ccc7bb",
+                "CaseTypeName": "Construction - In Jurisdiction",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "ea2eb18a-1d6d-4ff0-b5f6-7c97573c7d1d_bf021940-07ed-4614-89fe-c91fd0d17f55",
+                "CaseTypeName": "Construction - Out of Jurisdiction",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "bf5a71b7-3635-4442-9f41-9497c128a523_7c724f3a-de43-41fb-9000-4edd661b406b",
+                "CaseTypeName": "Contractor - Electrical Contractor",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "bf5a71b7-3635-4442-9f41-9497c128a523_9845905f-0a57-4851-a4f7-1af4e48c216a",
+                "CaseTypeName": "Contractor - Engineering Contractor",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "bf5a71b7-3635-4442-9f41-9497c128a523_ea00c5ec-1e59-4aac-b6ac-02d2ac139d7b",
+                "CaseTypeName": "Contractor - General Contractor",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "bf5a71b7-3635-4442-9f41-9497c128a523_cda23766-892a-413d-880c-148b19b2696d",
+                "CaseTypeName": "Contractor - Mechanical Contractor",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "bf5a71b7-3635-4442-9f41-9497c128a523_1cf20384-a21c-4661-8acd-0768731fe575",
+                "CaseTypeName": "Contractor - Plumbing Contractor",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "7b0c2a74-724c-43b6-9038-887fc152a0c6_a0d8cc0d-71cb-45b6-84b9-0a76fea1b0fe",
+                "CaseTypeName": "Demolition - Non-Residential",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "7b0c2a74-724c-43b6-9038-887fc152a0c6_a0bb4a70-f672-487a-ad66-4111b8e9d98a",
+                "CaseTypeName": "Demolition - Residential",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "3eed0206-bead-48a5-97bf-4147bacbb8d7_412c1345-9828-4cc5-b01f-f1f173ccc7bb",
+                "CaseTypeName": "Educational Services - In Jurisdiction",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "3eed0206-bead-48a5-97bf-4147bacbb8d7_bf021940-07ed-4614-89fe-c91fd0d17f55",
+                "CaseTypeName": "Educational Services - Out of Jurisdiction",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "ac078529-b927-4d4f-a2a8-59fcad025114_ba999c79-b419-4674-8a09-e0b2cb398497",
+                "CaseTypeName": "Electrical (Non-Residential) - Alteration/Repair",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "ac078529-b927-4d4f-a2a8-59fcad025114_468c1dc8-c8af-4d28-e287-5681de813d4b",
+                "CaseTypeName": "Electrical (Non-Residential) - Generators",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "ac078529-b927-4d4f-a2a8-59fcad025114_fe69cf24-be34-4fab-aee4-da5afabc62fb",
+                "CaseTypeName": "Electrical (Non-Residential) - New Construction",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "ac078529-b927-4d4f-a2a8-59fcad025114_aa9d5872-85f0-40ec-aa22-7d122aa0e4f5",
+                "CaseTypeName": "Electrical (Non-Residential) - Repair",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "ac078529-b927-4d4f-a2a8-59fcad025114_9b890031-2e4d-4448-a847-8711cc665436",
+                "CaseTypeName": "Electrical (Non-Residential) - Service Change",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "ac078529-b927-4d4f-a2a8-59fcad025114_b57e5881-7e9e-4b7c-bda5-7ac227627c99",
+                "CaseTypeName": "Electrical (Non-Residential) - Sign - Legacy",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "ac078529-b927-4d4f-a2a8-59fcad025114_a848f7b2-fd35-4acd-a08c-dd328067d7c9",
+                "CaseTypeName": "Electrical (Non-Residential) - Swimming Pool",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "ac078529-b927-4d4f-a2a8-59fcad025114_b1c58208-fcee-45be-b10e-e0b8913b910f",
+                "CaseTypeName": "Electrical (Non-Residential) - Trade Only",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "3f569456-8821-433d-8abe-420327950470_ba999c79-b419-4674-8a09-e0b2cb398497",
+                "CaseTypeName": "Electrical (Residential) - Alteration/Repair",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "3f569456-8821-433d-8abe-420327950470_468c1dc8-c8af-4d28-e287-5681de813d4b",
+                "CaseTypeName": "Electrical (Residential) - Generators",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "3f569456-8821-433d-8abe-420327950470_fe69cf24-be34-4fab-aee4-da5afabc62fb",
+                "CaseTypeName": "Electrical (Residential) - New Construction",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "3f569456-8821-433d-8abe-420327950470_aa9d5872-85f0-40ec-aa22-7d122aa0e4f5",
+                "CaseTypeName": "Electrical (Residential) - Repair",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "3f569456-8821-433d-8abe-420327950470_9b890031-2e4d-4448-a847-8711cc665436",
+                "CaseTypeName": "Electrical (Residential) - Service Change",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "3f569456-8821-433d-8abe-420327950470_b57e5881-7e9e-4b7c-bda5-7ac227627c99",
+                "CaseTypeName": "Electrical (Residential) - Sign - Legacy",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "3f569456-8821-433d-8abe-420327950470_a848f7b2-fd35-4acd-a08c-dd328067d7c9",
+                "CaseTypeName": "Electrical (Residential) - Swimming Pool",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "3f569456-8821-433d-8abe-420327950470_b1c58208-fcee-45be-b10e-e0b8913b910f",
+                "CaseTypeName": "Electrical (Residential) - Trade Only",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "5867b128-b0fc-4326-a413-e5ce306b6b97_412c1345-9828-4cc5-b01f-f1f173ccc7bb",
+                "CaseTypeName": "Finance and Insurance - In Jurisdiction",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "5867b128-b0fc-4326-a413-e5ce306b6b97_bf021940-07ed-4614-89fe-c91fd0d17f55",
+                "CaseTypeName": "Finance and Insurance - Out of Jurisdiction",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "2970e2bb-eb7c-4b3c-9e42-0d108ac220b6_319865a3-83d1-427e-b857-142d018e239d",
+                "CaseTypeName": "Fire - Alarm",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "2970e2bb-eb7c-4b3c-9e42-0d108ac220b6_75ad0cef-d7b4-2887-f066-aa66ee40fc2e",
+                "CaseTypeName": "Fire - BDA - Bidirectional Amplifiers",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "2970e2bb-eb7c-4b3c-9e42-0d108ac220b6_8bcfe930-2843-4bb9-9c28-798dca0d446e",
+                "CaseTypeName": "Fire - Fire Inspection",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "2970e2bb-eb7c-4b3c-9e42-0d108ac220b6_d4cceedd-3dcf-b413-628a-5f8c6aed1b08",
+                "CaseTypeName": "Fire - Fire Prevention Inspection",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "2970e2bb-eb7c-4b3c-9e42-0d108ac220b6_0311f58f-631f-480b-bf1c-108737d9fe50",
+                "CaseTypeName": "Fire - Fire Sprinkler",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "2970e2bb-eb7c-4b3c-9e42-0d108ac220b6_4d3c18ec-6e53-45bd-9ac6-018593978bc2",
+                "CaseTypeName": "Fire - Hood",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "2970e2bb-eb7c-4b3c-9e42-0d108ac220b6_d05d26e5-855e-69d2-2500-7e807b446b93",
+                "CaseTypeName": "Fire - Lithium Battery",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "2970e2bb-eb7c-4b3c-9e42-0d108ac220b6_e25bc5bf-66a0-4e64-81a0-dc15539b61dc",
+                "CaseTypeName": "Fire - Supression System",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "2970e2bb-eb7c-4b3c-9e42-0d108ac220b6_c3909fb9-212e-406a-bd4a-61c6c472f64f",
+                "CaseTypeName": "Fire - Tank",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "9f72374a-20d2-dc44-4a54-8b299f3881d8_3b5d0d09-808a-09ca-c6c7-0c00ef823634",
+                "CaseTypeName": "Floodplain - Flood Study/Mitigation",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "9f72374a-20d2-dc44-4a54-8b299f3881d8_1c3a3812-7acd-90df-28b5-9a6f779c9e5f",
+                "CaseTypeName": "Floodplain - Floodplain - Large",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "9f72374a-20d2-dc44-4a54-8b299f3881d8_45fc13d7-10dd-7fd3-ffaf-ec278a21a6e9",
+                "CaseTypeName": "Floodplain - Floodplain - Small",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "6eee70e0-0187-4686-b621-dae93c6ff0a3_b4c46765-29b8-4bcd-8a16-6b2df6876ad5",
+                "CaseTypeName": "Future Land Use Map Amendment",
+                "CategoryObjectId": 2,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "742fd25e-3790-4eaf-b0c4-0f927f95c8da_d52cc680-3210-4b8d-bcd2-f685e5885cc5",
+                "CaseTypeName": "Garage Sale - Garage Sale",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "fd3ca0be-139e-4cda-8dfc-c8b6c48697cc_b1c58208-fcee-45be-b10e-e0b8913b910f",
+                "CaseTypeName": "Gas Permit - Trade Only",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "3033397e-b7ac-4c3e-abd2-224fd9059f19_a0d8cc0d-71cb-45b6-84b9-0a76fea1b0fe",
+                "CaseTypeName": "Grading - Non-Residential",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "3033397e-b7ac-4c3e-abd2-224fd9059f19_a0bb4a70-f672-487a-ad66-4111b8e9d98a",
+                "CaseTypeName": "Grading - Residential",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "8c1ca252-4009-4b84-b87d-cf09200db983_e093e87a-deb9-4106-9e01-5848e44696bc",
+                "CaseTypeName": "HD - None of the Above",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "b82c509f-659d-4e41-a560-e2863d051b20_412c1345-9828-4cc5-b01f-f1f173ccc7bb",
+                "CaseTypeName": "Health Care and Social Assistance - In Jurisdiction",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "b82c509f-659d-4e41-a560-e2863d051b20_bf021940-07ed-4614-89fe-c91fd0d17f55",
+                "CaseTypeName": "Health Care and Social Assistance - Out of Jurisdiction",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "1c70bc78-a5ab-499d-ade5-603c68d17c4a_bce1ae81-2855-4f47-ad0f-8a9e669d1c57",
+                "CaseTypeName": "Health Services - Audiologist",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "1c70bc78-a5ab-499d-ade5-603c68d17c4a_64ce8608-9791-4e57-8bc7-cd6c41ea1f2d",
+                "CaseTypeName": "Health Services - Chiropractor",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "1c70bc78-a5ab-499d-ade5-603c68d17c4a_7a790c4d-3e63-4e3f-8dcd-963b37124441",
+                "CaseTypeName": "Health Services - Clinical Social Worker",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "1c70bc78-a5ab-499d-ade5-603c68d17c4a_1962dab6-58d4-4bc7-9f9f-7d81093c191c",
+                "CaseTypeName": "Health Services - Dentist",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "1c70bc78-a5ab-499d-ade5-603c68d17c4a_8c0c2efd-6998-4ac4-8508-543078dbcd24",
+                "CaseTypeName": "Health Services - Dietician",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "1c70bc78-a5ab-499d-ade5-603c68d17c4a_c9bfe670-2caa-4fce-a198-82c26f629d51",
+                "CaseTypeName": "Health Services - Dispensing Optician",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "1c70bc78-a5ab-499d-ade5-603c68d17c4a_8c93b0a7-32a5-439b-9166-30b54842be87",
+                "CaseTypeName": "Health Services - Marriage and Family Therapist",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "1c70bc78-a5ab-499d-ade5-603c68d17c4a_38dc117e-b64e-4c7a-bc53-5e11e10a9223",
+                "CaseTypeName": "Health Services - Massage Therapist",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "1c70bc78-a5ab-499d-ade5-603c68d17c4a_6506a752-d83f-4aa4-b108-b628be45ff42",
+                "CaseTypeName": "Health Services - Mental Health Counselor",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "1c70bc78-a5ab-499d-ade5-603c68d17c4a_7bd9daaf-0e6a-4d3a-a97a-452c0a00ff0f",
+                "CaseTypeName": "Health Services - Nurse/Midwife",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "1c70bc78-a5ab-499d-ade5-603c68d17c4a_14263241-0366-4f3d-a1c3-e97d43910644",
+                "CaseTypeName": "Health Services - Nutritionist",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "1c70bc78-a5ab-499d-ade5-603c68d17c4a_fd2382c7-1025-44ad-acdc-3066d114fd88",
+                "CaseTypeName": "Health Services - Occupational Therapist",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "1c70bc78-a5ab-499d-ade5-603c68d17c4a_a63e45d1-935e-468c-bc1f-54e457be376c",
+                "CaseTypeName": "Health Services - Optometrist",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "1c70bc78-a5ab-499d-ade5-603c68d17c4a_8a0008c2-76a3-414a-98b4-34de8bc80ee3",
+                "CaseTypeName": "Health Services - Physical Therapist",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "1c70bc78-a5ab-499d-ade5-603c68d17c4a_0af41032-4330-475b-9977-ba73365cdb98",
+                "CaseTypeName": "Health Services - Physician",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "1c70bc78-a5ab-499d-ade5-603c68d17c4a_e2ebc0f3-273c-42ab-bd46-6d4e63a1ee62",
+                "CaseTypeName": "Health Services - Podiatrist",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "1c70bc78-a5ab-499d-ade5-603c68d17c4a_e04be178-4077-4f7e-98c1-efe5048481a6",
+                "CaseTypeName": "Health Services - Psychologist",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "1c70bc78-a5ab-499d-ade5-603c68d17c4a_5aadeba4-69a0-43de-b2d3-1264a2591432",
+                "CaseTypeName": "Health Services - School Psychologist",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "1c70bc78-a5ab-499d-ade5-603c68d17c4a_52b1e492-597f-4b04-89a9-fb4b3ddd0511",
+                "CaseTypeName": "Health Services - Speech Pathologist",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "3e41c0f7-8f33-48d5-9096-542dea696575_N/A",
+                "CaseTypeName": "Home Occupation - N/A",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "024e330b-e8ac-451a-9fa1-5e0c1a4648c7_412c1345-9828-4cc5-b01f-f1f173ccc7bb",
+                "CaseTypeName": "Information - In Jurisdiction",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "024e330b-e8ac-451a-9fa1-5e0c1a4648c7_bf021940-07ed-4614-89fe-c91fd0d17f55",
+                "CaseTypeName": "Information - Out of Jurisdiction",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "a333b7c7-f2b7-4fcf-b755-8c59b9ccf0fb_36a544d1-d924-4a0b-a0af-bf4d7f38c8c9",
+                "CaseTypeName": "Land Disturbance - Clearing & Grubbing",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "a333b7c7-f2b7-4fcf-b755-8c59b9ccf0fb_6cf43700-3c4d-42ac-977c-8d3e1148b1ad",
+                "CaseTypeName": "Land Disturbance - Development (Non-Single Family)",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "a333b7c7-f2b7-4fcf-b755-8c59b9ccf0fb_498bf75c-281b-41fe-9d36-e2bf3937bf27",
+                "CaseTypeName": "Land Disturbance - Development (Single Family)",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "a333b7c7-f2b7-4fcf-b755-8c59b9ccf0fb_2bacac76-0a90-4527-8103-e4c84cf26b30",
+                "CaseTypeName": "Land Disturbance - Grading",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "04f3f58d-76c2-4afb-9c62-8e3418e3eaa9_N/A",
+                "CaseTypeName": "Land Use - N/A",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "58050e81-7ecf-4f63-b9d8-ee48ded04be3_bb298b85-df21-49c8-85ce-b0396a642de8",
+                "CaseTypeName": "LDA - Clearing & Grubbing",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "58050e81-7ecf-4f63-b9d8-ee48ded04be3_cb7aa575-a1a7-43b3-bd7f-1ef81b35d260",
+                "CaseTypeName": "LDA - Development Non-Single Family",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "58050e81-7ecf-4f63-b9d8-ee48ded04be3_9913eff4-3dae-44ce-8a01-6390c26e0569",
+                "CaseTypeName": "LDA - Development Single Family",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "58050e81-7ecf-4f63-b9d8-ee48ded04be3_6201f800-e7a6-45bd-878f-cf977f82a0d9",
+                "CaseTypeName": "LDA - Grading",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "056a1542-950d-4b1b-93bf-5c4f40230909_N/A",
+                "CaseTypeName": "Lot Line Adjustment - N/A",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "4b71d0d5-59ea-4326-b75b-2544b38e6b23_412c1345-9828-4cc5-b01f-f1f173ccc7bb",
+                "CaseTypeName": "Management of Companies and Enterprises - In Jurisdiction",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "4b71d0d5-59ea-4326-b75b-2544b38e6b23_bf021940-07ed-4614-89fe-c91fd0d17f55",
+                "CaseTypeName": "Management of Companies and Enterprises - Out of Jurisdiction",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "3b8faa32-990b-4b29-9a90-0a3f849b8aa3_ebad66b5-7f2e-4569-9b24-f7c7eab05830",
+                "CaseTypeName": "Manufactured (Commercial) - Manufactured in Park",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "3b8faa32-990b-4b29-9a90-0a3f849b8aa3_35443699-f1e9-4ae0-8fd5-c0d7d2566e17",
+                "CaseTypeName": "Manufactured (Commercial) - Office",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "806e76bf-3dd7-47a8-97bf-ded4c5885684_ebad66b5-7f2e-4569-9b24-f7c7eab05830",
+                "CaseTypeName": "Manufactured (Residential) - Manufactured in Park",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "806e76bf-3dd7-47a8-97bf-ded4c5885684_cffa45c6-6194-43af-9b67-31956159c70e",
+                "CaseTypeName": "Manufactured (Residential) - Manufactured/Mobile Home",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "0ece1016-9da5-41e8-a78b-5ee7bbb6be6b_412c1345-9828-4cc5-b01f-f1f173ccc7bb",
+                "CaseTypeName": "Manufacturing - In Jurisdiction",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "0ece1016-9da5-41e8-a78b-5ee7bbb6be6b_bf021940-07ed-4614-89fe-c91fd0d17f55",
+                "CaseTypeName": "Manufacturing - Out of Jurisdiction",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "ea803f56-d5af-4a61-ace4-ae2310c1ef57_4478388d-6a3e-4706-b641-727adad37e96",
+                "CaseTypeName": "Mechanical (Legacy) - HVAC Changeout",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "925c11bc-2d48-4137-96f8-b4f19f1e315c_ba999c79-b419-4674-8a09-e0b2cb398497",
+                "CaseTypeName": "Mechanical (Non-Residential) - Alteration/Repair",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "925c11bc-2d48-4137-96f8-b4f19f1e315c_4478388d-6a3e-4706-b641-727adad37e96",
+                "CaseTypeName": "Mechanical (Non-Residential) - HVAC Changeout",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "925c11bc-2d48-4137-96f8-b4f19f1e315c_1aadd9a0-b6fe-48c6-afb2-c3d023cb01ab",
+                "CaseTypeName": "Mechanical (Non-Residential) - HVAC New Installation",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "925c11bc-2d48-4137-96f8-b4f19f1e315c_fe69cf24-be34-4fab-aee4-da5afabc62fb",
+                "CaseTypeName": "Mechanical (Non-Residential) - New Construction",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "925c11bc-2d48-4137-96f8-b4f19f1e315c_aa9d5872-85f0-40ec-aa22-7d122aa0e4f5",
+                "CaseTypeName": "Mechanical (Non-Residential) - Repair",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "74eccf4a-f523-4593-96af-a052cc731d31_ba999c79-b419-4674-8a09-e0b2cb398497",
+                "CaseTypeName": "Mechanical (Residential) - Alteration/Repair",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "74eccf4a-f523-4593-96af-a052cc731d31_1aadd9a0-b6fe-48c6-afb2-c3d023cb01ab",
+                "CaseTypeName": "Mechanical (Residential) - HVAC New Installation",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "74eccf4a-f523-4593-96af-a052cc731d31_fe69cf24-be34-4fab-aee4-da5afabc62fb",
+                "CaseTypeName": "Mechanical (Residential) - New Construction",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "74eccf4a-f523-4593-96af-a052cc731d31_aa9d5872-85f0-40ec-aa22-7d122aa0e4f5",
+                "CaseTypeName": "Mechanical (Residential) - Repair",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "a30e57ab-c86f-4c8f-bbd5-4ee4cdbcf3c1_412c1345-9828-4cc5-b01f-f1f173ccc7bb",
+                "CaseTypeName": "Mining, Quarrying, and Oil and Gas Extraction - In Jurisdiction",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "a30e57ab-c86f-4c8f-bbd5-4ee4cdbcf3c1_bf021940-07ed-4614-89fe-c91fd0d17f55",
+                "CaseTypeName": "Mining, Quarrying, and Oil and Gas Extraction - Out of Jurisdiction",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "e40059b2-01a0-4665-b359-6dce737b5a9e_9bba585e-9a30-413a-a38a-4e05f3a10ed5",
+                "CaseTypeName": "New Sunday Sales",
+                "CategoryObjectId": 4,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "e40059b2-01a0-4665-b359-6dce737b5a9e_1f466e32-6bd0-96cc-516a-255427299dcc",
+                "CaseTypeName": "New Sunday Sales - Sunday Sales License",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "a9aea8d2-f1e6-4c43-9761-1aae0a44865b_9bba585e-9a30-413a-a38a-4e05f3a10ed5",
+                "CaseTypeName": "Occupational Tax",
+                "CategoryObjectId": 4,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "a9aea8d2-f1e6-4c43-9761-1aae0a44865b_2b073528-5fb5-b9ba-7921-55a24b071f0c",
+                "CaseTypeName": "Occupational Tax - Business License",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "a9aea8d2-f1e6-4c43-9761-1aae0a44865b_e3285ec0-96d6-4a0a-a0eb-6086627dc7f8",
+                "CaseTypeName": "Occupational Tax - Film",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "a9aea8d2-f1e6-4c43-9761-1aae0a44865b_d22d01be-7c15-4dba-8e7e-deb1b31e113d",
+                "CaseTypeName": "Occupational Tax - Hotel/Motel",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "a9aea8d2-f1e6-4c43-9761-1aae0a44865b_feac93ed-f067-46c5-86a3-4d2c29d3e0c5",
+                "CaseTypeName": "Occupational Tax - Package Shop",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "8ad4f998-9728-44cc-bfa7-43826ba454fc_9bba585e-9a30-413a-a38a-4e05f3a10ed5",
+                "CaseTypeName": "Occupational Tax - Seasonal",
+                "CategoryObjectId": 4,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "8ad4f998-9728-44cc-bfa7-43826ba454fc_2f7a4b58-ce21-6773-3716-2a77c7efa05d",
+                "CaseTypeName": "Occupational Tax - Seasonal - Seasonal Business",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "a9aea8d2-f1e6-4c43-9761-1aae0a44865b_963f9bb8-1978-4654-89cf-27d7f1e4d66e",
+                "CaseTypeName": "Occupational Tax - STR – Short Term Rental",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "a9aea8d2-f1e6-4c43-9761-1aae0a44865b_a1cc80af-d1b1-4892-91cd-8d1be39fb075",
+                "CaseTypeName": "Occupational Tax - Sunday Sales",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "0822516a-c5bc-4064-bd5a-ae757021e25c_412c1345-9828-4cc5-b01f-f1f173ccc7bb",
+                "CaseTypeName": "Other Services (except Public Administration) - In Jurisdiction",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "0822516a-c5bc-4064-bd5a-ae757021e25c_bf021940-07ed-4614-89fe-c91fd0d17f55",
+                "CaseTypeName": "Other Services (except Public Administration) - Out of Jurisdiction",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "7acba1b1-e91c-4cb0-804b-9fdae205118a_9bba585e-9a30-413a-a38a-4e05f3a10ed5",
+                "CaseTypeName": "Parade and Public Assembly",
+                "CategoryObjectId": 4,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "5aa99bda-a7ff-4369-bc84-5713644bee9a_a4eee70c-1dba-49fc-9b7b-315b3411c35b",
+                "CaseTypeName": "Plan Review of W&S System - Legacy",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "aa4056d5-2a87-4e3a-94fc-b944679ab47c_N/A",
+                "CaseTypeName": "Planned Unit Development - N/A",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "5992ed5c-311f-4a10-b36c-8fee26281582_b1c58208-fcee-45be-b10e-e0b8913b910f",
+                "CaseTypeName": "Plumbing (Legacy) - Trade Only",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "cc34f905-4b48-4580-b364-0a38e267ad80_ba999c79-b419-4674-8a09-e0b2cb398497",
+                "CaseTypeName": "Plumbing (Non-Residential) - Alteration/Repair",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "cc34f905-4b48-4580-b364-0a38e267ad80_fe69cf24-be34-4fab-aee4-da5afabc62fb",
+                "CaseTypeName": "Plumbing (Non-Residential) - New Construction",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "cc34f905-4b48-4580-b364-0a38e267ad80_aa9d5872-85f0-40ec-aa22-7d122aa0e4f5",
+                "CaseTypeName": "Plumbing (Non-Residential) - Repair",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "cc34f905-4b48-4580-b364-0a38e267ad80_a848f7b2-fd35-4acd-a08c-dd328067d7c9",
+                "CaseTypeName": "Plumbing (Non-Residential) - Swimming Pool",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "cc34f905-4b48-4580-b364-0a38e267ad80_c715311c-e2ca-4632-81d7-1998aec802d9",
+                "CaseTypeName": "Plumbing (Non-Residential) - Water Heater",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "0f706ae8-bf38-4f8d-b364-c4998c909eff_ba999c79-b419-4674-8a09-e0b2cb398497",
+                "CaseTypeName": "Plumbing (Residential) - Alteration/Repair",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "0f706ae8-bf38-4f8d-b364-c4998c909eff_fe69cf24-be34-4fab-aee4-da5afabc62fb",
+                "CaseTypeName": "Plumbing (Residential) - New Construction",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "0f706ae8-bf38-4f8d-b364-c4998c909eff_aa9d5872-85f0-40ec-aa22-7d122aa0e4f5",
+                "CaseTypeName": "Plumbing (Residential) - Repair",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "0f706ae8-bf38-4f8d-b364-c4998c909eff_a848f7b2-fd35-4acd-a08c-dd328067d7c9",
+                "CaseTypeName": "Plumbing (Residential) - Swimming Pool",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "0f706ae8-bf38-4f8d-b364-c4998c909eff_c715311c-e2ca-4632-81d7-1998aec802d9",
+                "CaseTypeName": "Plumbing (Residential) - Water Heater",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "bc030596-63f9-420b-9c53-2709b8301fc5_a00e9c03-2b62-4e8f-b8e2-45864bf9030c",
+                "CaseTypeName": "Pool (Non-Residential) - Above Ground",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "bc030596-63f9-420b-9c53-2709b8301fc5_71c8f69e-5072-48d2-88f1-f36bdf43f08a",
+                "CaseTypeName": "Pool (Non-Residential) - In Ground",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "2642d353-a8f5-4970-89e1-b9aa4440fd24_a00e9c03-2b62-4e8f-b8e2-45864bf9030c",
+                "CaseTypeName": "Pool (Residential) - Above Ground",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "2642d353-a8f5-4970-89e1-b9aa4440fd24_71c8f69e-5072-48d2-88f1-f36bdf43f08a",
+                "CaseTypeName": "Pool (Residential) - In Ground",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "34dab30b-b546-4df4-9e0a-561d2df82448_N/A",
+                "CaseTypeName": "Pre-Application Review - N/A",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "9eb78cb3-48ae-4a38-8d3f-1546feffaa27_476ddd4c-d212-4f59-9093-c8cc5b02f807",
+                "CaseTypeName": "Professional License Review - Professional License Review",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "a1699370-cdc7-4b86-b231-8ec44344ae3c_c2dcd2d6-45f5-4ebb-8bca-82dfc9ebf9d2",
+                "CaseTypeName": "Professional Regulation - Architect",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "a1699370-cdc7-4b86-b231-8ec44344ae3c_5be677f4-dabb-4a57-9889-c3f7249204e6",
+                "CaseTypeName": "Professional Regulation - Attorney",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "a1699370-cdc7-4b86-b231-8ec44344ae3c_a32183a8-2aa3-4bce-9506-e7c1fb8de57b",
+                "CaseTypeName": "Professional Regulation - Barber",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "a1699370-cdc7-4b86-b231-8ec44344ae3c_255067f4-a402-444f-9d2b-a126e1106bde",
+                "CaseTypeName": "Professional Regulation - Beautician",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "a1699370-cdc7-4b86-b231-8ec44344ae3c_54106c59-fe72-4c6f-bde6-aa88dafd7281",
+                "CaseTypeName": "Professional Regulation - CPA",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "a1699370-cdc7-4b86-b231-8ec44344ae3c_27a4c695-d43b-4f21-9094-b295c7c20fd0",
+                "CaseTypeName": "Professional Regulation - Insurance Adjuster",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "a1699370-cdc7-4b86-b231-8ec44344ae3c_20dba1cf-dffa-4e5c-afcd-fe93f8438e5e",
+                "CaseTypeName": "Professional Regulation - Interior Designer",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "a1699370-cdc7-4b86-b231-8ec44344ae3c_9395c93a-9743-46b5-a1e3-6a5b8c1907ce",
+                "CaseTypeName": "Professional Regulation - Land Surveyor",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "a1699370-cdc7-4b86-b231-8ec44344ae3c_6486286e-f75a-421d-a29c-f467fd771a88",
+                "CaseTypeName": "Professional Regulation - Landscape Architect",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "a1699370-cdc7-4b86-b231-8ec44344ae3c_543770f0-2686-49fa-b765-741e289bbe12",
+                "CaseTypeName": "Professional Regulation - Real Estate Appraiser",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "a1699370-cdc7-4b86-b231-8ec44344ae3c_23e8cf2d-37cd-49a3-8639-798266207e88",
+                "CaseTypeName": "Professional Regulation - Real Estate Broker",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "a1699370-cdc7-4b86-b231-8ec44344ae3c_ac775371-4caf-4062-b022-9628fd26409d",
+                "CaseTypeName": "Professional Regulation - Stock/Bond/Commodity Broker",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "a1699370-cdc7-4b86-b231-8ec44344ae3c_8093aeab-6985-4b4c-b60c-ce6e50bdb59e",
+                "CaseTypeName": "Professional Regulation - Veterinarian",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "acfb07d3-bf50-4a02-b03d-52314989e351_412c1345-9828-4cc5-b01f-f1f173ccc7bb",
+                "CaseTypeName": "Professional, Scientific, and Technical Services - In Jurisdiction",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "acfb07d3-bf50-4a02-b03d-52314989e351_bf021940-07ed-4614-89fe-c91fd0d17f55",
+                "CaseTypeName": "Professional, Scientific, and Technical Services - Out of Jurisdiction",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "ce4a4755-c390-4144-a858-2cd0def2a8f3_412c1345-9828-4cc5-b01f-f1f173ccc7bb",
+                "CaseTypeName": "Public Administration - In Jurisdiction",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "ce4a4755-c390-4144-a858-2cd0def2a8f3_bf021940-07ed-4614-89fe-c91fd0d17f55",
+                "CaseTypeName": "Public Administration - Out of Jurisdiction",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "2d8f9049-2ced-4431-8fbc-985820122393_412c1345-9828-4cc5-b01f-f1f173ccc7bb",
+                "CaseTypeName": "Real Estate and Rental and Leasing - In Jurisdiction",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "2d8f9049-2ced-4431-8fbc-985820122393_bf021940-07ed-4614-89fe-c91fd0d17f55",
+                "CaseTypeName": "Real Estate and Rental and Leasing - Out of Jurisdiction",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "295a2047-934f-4d83-b386-93c46cc8e3d9_307de8f1-89f3-4272-8f40-55c4f54f3ca6",
+                "CaseTypeName": "Regulatory Business - Ice Cream Vendor",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "295a2047-934f-4d83-b386-93c46cc8e3d9_94354934-cad1-4053-aacd-3efbbc44f159",
+                "CaseTypeName": "Regulatory Business - Junk Dealer",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "295a2047-934f-4d83-b386-93c46cc8e3d9_b7fe2976-01f7-45cd-831b-b2f3d00341bf",
+                "CaseTypeName": "Regulatory Business - Pawn Broker",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "295a2047-934f-4d83-b386-93c46cc8e3d9_b4adf4a0-c290-4c24-87f4-9b7fd4478bc8",
+                "CaseTypeName": "Regulatory Business - Peddlers",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "295a2047-934f-4d83-b386-93c46cc8e3d9_2935a909-94ca-43f0-9126-ed4c0717f867",
+                "CaseTypeName": "Regulatory Business - Solicitors",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "d69c5ca6-243f-4b65-9179-f7cc54f6b384_660ceae6-81da-4f1d-9f9f-22a6fc5019b0",
+                "CaseTypeName": "Residential - Addition",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "d69c5ca6-243f-4b65-9179-f7cc54f6b384_ba999c79-b419-4674-8a09-e0b2cb398497",
+                "CaseTypeName": "Residential - Alteration/Repair",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "d69c5ca6-243f-4b65-9179-f7cc54f6b384_df3cf097-6004-4847-9278-04e9d7ca7c6c",
+                "CaseTypeName": "Residential - Demolition",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "d69c5ca6-243f-4b65-9179-f7cc54f6b384_361af037-4f97-4d00-ba03-dc1d86180772",
+                "CaseTypeName": "Residential - Dock",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "d69c5ca6-243f-4b65-9179-f7cc54f6b384_780fc589-07b4-4f44-8e6f-10e8d2bd1e71",
+                "CaseTypeName": "Residential - Electrical",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "d69c5ca6-243f-4b65-9179-f7cc54f6b384_63c58e2f-44c0-4ed3-93c5-0f7f3ad63900",
+                "CaseTypeName": "Residential - Fence",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "d69c5ca6-243f-4b65-9179-f7cc54f6b384_613943da-0096-4962-927a-fa240aebf2c4",
+                "CaseTypeName": "Residential - Foundation",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "d69c5ca6-243f-4b65-9179-f7cc54f6b384_7f1ae6b2-ed64-4fad-895e-86f9b33fb86f",
+                "CaseTypeName": "Residential - Garage",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "d69c5ca6-243f-4b65-9179-f7cc54f6b384_dc43b63b-243c-4f2d-8ce0-139120572b56",
+                "CaseTypeName": "Residential - House Moving",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "d69c5ca6-243f-4b65-9179-f7cc54f6b384_1504c160-399e-471f-a9f5-abd1caf67aab",
+                "CaseTypeName": "Residential - Irrigation Well",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "d69c5ca6-243f-4b65-9179-f7cc54f6b384_cffa45c6-6194-43af-9b67-31956159c70e",
+                "CaseTypeName": "Residential - Manufactured/Mobile Home",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "d69c5ca6-243f-4b65-9179-f7cc54f6b384_1270782b-1b50-439d-a22d-ead084c73e2a",
+                "CaseTypeName": "Residential - Mechanical",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "d69c5ca6-243f-4b65-9179-f7cc54f6b384_43958cf1-c7c8-4870-b3fc-64c397c8692e",
+                "CaseTypeName": "Residential - New Duplex",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "d69c5ca6-243f-4b65-9179-f7cc54f6b384_fff226da-a835-43b2-8243-856d2a6c1f1a",
+                "CaseTypeName": "Residential - New Single Family",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "d69c5ca6-243f-4b65-9179-f7cc54f6b384_e1d0babd-36bd-472f-bbf9-50dc60475fd1",
+                "CaseTypeName": "Residential - Plumbing",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "d69c5ca6-243f-4b65-9179-f7cc54f6b384_40229f3b-83f3-4d16-9895-22f517346ab1",
+                "CaseTypeName": "Residential - Remodel",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "d69c5ca6-243f-4b65-9179-f7cc54f6b384_02728c34-e12b-419f-a4ed-52639f625810",
+                "CaseTypeName": "Residential - Roofing",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "d69c5ca6-243f-4b65-9179-f7cc54f6b384_93ebe860-6b4e-4496-8f0c-317d3056647f",
+                "CaseTypeName": "Residential - Storage",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "d69c5ca6-243f-4b65-9179-f7cc54f6b384_a848f7b2-fd35-4acd-a08c-dd328067d7c9",
+                "CaseTypeName": "Residential - Swimming Pool",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "d69c5ca6-243f-4b65-9179-f7cc54f6b384_dd7fd58e-2a2a-420a-bc5f-5d203755b768",
+                "CaseTypeName": "Residential - Water Well",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "94e6e0a1-958b-4330-b74d-77f40ab2c38e_412c1345-9828-4cc5-b01f-f1f173ccc7bb",
+                "CaseTypeName": "Retail Trade - In Jurisdiction",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "94e6e0a1-958b-4330-b74d-77f40ab2c38e_bf021940-07ed-4614-89fe-c91fd0d17f55",
+                "CaseTypeName": "Retail Trade - Out of Jurisdiction",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "47d73166-4f56-43ff-afdc-efe5de883919_N/A",
+                "CaseTypeName": "Rezone - N/A",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "82ceb452-fba8-4f64-8790-82e2ac470365_fbf8d3d3-1341-4962-90f8-96474b3a4b56",
+                "CaseTypeName": "Right of Way - Right of Way Construction",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "82ceb452-fba8-4f64-8790-82e2ac470365_dcbfcbe0-026c-4608-9096-61b1409a05d6",
+                "CaseTypeName": "Right of Way - Right of Way Permanent Use",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "82ceb452-fba8-4f64-8790-82e2ac470365_78b64bc7-8412-4410-87ae-6f0671102120",
+                "CaseTypeName": "Right of Way - Right of Way Temporary Use",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "fa640c8e-13ab-cc4b-bdca-e89eb1f5a79d_963f9bb8-1978-4654-89cf-27d7f1e4d66e",
+                "CaseTypeName": "Short Term Rental - STR – Short Term Rental",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "a5f44bf3-4fba-4b55-9e72-b0dc246f6a14_aa02c351-8738-4916-8e46-7193cfddb2a9",
+                "CaseTypeName": "Sign - Billboard",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "a5f44bf3-4fba-4b55-9e72-b0dc246f6a14_874f2e3f-fc51-43e3-bb12-6706930873ea",
+                "CaseTypeName": "Sign - Freestanding",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "a5f44bf3-4fba-4b55-9e72-b0dc246f6a14_d19e702e-0181-49d1-bd8d-967d709776ed",
+                "CaseTypeName": "Sign - Monument",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "a5f44bf3-4fba-4b55-9e72-b0dc246f6a14_b57e5881-7e9e-4b7c-bda5-7ac227627c99",
+                "CaseTypeName": "Sign - Sign - Legacy",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "a5f44bf3-4fba-4b55-9e72-b0dc246f6a14_9fad8fad-acb2-44e1-a212-77bb322d2966",
+                "CaseTypeName": "Sign - Temporary Banner",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "a5f44bf3-4fba-4b55-9e72-b0dc246f6a14_7da682b9-f622-484f-a631-8524e59d2cf5",
+                "CaseTypeName": "Sign - Wall Mounted",
+                "CategoryObjectId": 1,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "07c6ddfc-5862-4fbe-9b46-4b2230fcf63a_fc8a1849-ed15-4b47-950f-3e3c56e13071",
+                "CaseTypeName": "Site Plan - Amendment to an Existing Plan",
+                "CategoryObjectId": 2,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "07c6ddfc-5862-4fbe-9b46-4b2230fcf63a_0fbf949d-9933-4f60-b488-7c25354a3f27",
+                "CaseTypeName": "Site Plan - General Development Plan",
+                "CategoryObjectId": 2,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "07c6ddfc-5862-4fbe-9b46-4b2230fcf63a_06a05bac-161e-41f2-be34-f7d21c6836c6",
+                "CaseTypeName": "Site Plan - Master Plan",
+                "CategoryObjectId": 2,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "07c6ddfc-5862-4fbe-9b46-4b2230fcf63a_4c400aa6-4276-4884-9e64-da5f650c801d",
+                "CaseTypeName": "Site Plan - Revision to an Approved Site Plan",
+                "CategoryObjectId": 2,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "07c6ddfc-5862-4fbe-9b46-4b2230fcf63a_94bb00a8-5467-479e-88f5-572bff2ec7eb",
+                "CaseTypeName": "Site Plan - Sign Plan",
+                "CategoryObjectId": 2,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "07c6ddfc-5862-4fbe-9b46-4b2230fcf63a_d6756f92-88a0-4182-8c7f-e48d3c80c8cd",
+                "CaseTypeName": "Site Plan - Site Plan (No LDA or Variances)",
+                "CategoryObjectId": 2,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "07c6ddfc-5862-4fbe-9b46-4b2230fcf63a_e3f8e5c4-c1b8-4396-a55c-4c1734f8fe9f",
+                "CaseTypeName": "Site Plan - Specific Development Plan",
+                "CategoryObjectId": 2,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "5a307f8a-6e84-487e-a4dd-195c09535d2c_9bba585e-9a30-413a-a38a-4e05f3a10ed5",
+                "CaseTypeName": "Special Events Alcohol",
+                "CategoryObjectId": 4,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "ab14d728-78cf-4c55-b3b7-f243d15fcd43_9bba585e-9a30-413a-a38a-4e05f3a10ed5",
+                "CaseTypeName": "Special Events Permit",
+                "CategoryObjectId": 4,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "ab14d728-78cf-4c55-b3b7-f243d15fcd43_4f142cce-b75f-878f-924f-19f9959d385f",
+                "CaseTypeName": "Special Events Permit - Noise Permit",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "ab14d728-78cf-4c55-b3b7-f243d15fcd43_ebbf1934-ffe1-44f5-be3e-bd5867d5157f",
+                "CaseTypeName": "Special Events Permit - Public Exhibition or Display of Fireworks",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "ab14d728-78cf-4c55-b3b7-f243d15fcd43_2a9535f9-b777-9975-54a2-bfdbf559ec0b",
+                "CaseTypeName": "Special Events Permit - Pyrotechnics Exhibition or Display of Fireworks",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "6cf3a068-225e-4d9e-88dc-a2e0225dcc66_9bba585e-9a30-413a-a38a-4e05f3a10ed5",
+                "CaseTypeName": "Special Events Vendor",
+                "CategoryObjectId": 4,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "824b8e5b-8121-4997-ae8f-3fde93515554_b30cedcb-572c-432c-90d2-a9fc7798ccb9",
+                "CaseTypeName": "Special Use",
+                "CategoryObjectId": 2,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "aa8f3178-674e-42ff-8884-6d01df3aac1f_N/A",
+                "CaseTypeName": "Standard Building Plan - N/A",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "988b42f5-3b4d-469f-b30b-322759882a41_2bd42245-1ae8-4f78-82a8-fbb663a697cf",
+                "CaseTypeName": "Stormwater - NPDES - General",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "988b42f5-3b4d-469f-b30b-322759882a41_288fe65b-97d2-4573-90a1-501db23122b0",
+                "CaseTypeName": "Stormwater - NPDES - Individual",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "645d8c0a-e6bf-4b9d-87fd-3ede26f8c4c7_6812fbf5-00a1-47a7-8af4-9f85ae5c19d5",
+                "CaseTypeName": "Subdivision - Major (4 or more lots)",
+                "CategoryObjectId": 2,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "645d8c0a-e6bf-4b9d-87fd-3ede26f8c4c7_3635c493-00e7-46f3-a582-071813a1a8ab",
+                "CaseTypeName": "Subdivision - Minor (1-3 lots)",
+                "CategoryObjectId": 2,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "645d8c0a-e6bf-4b9d-87fd-3ede26f8c4c7_98b36631-b379-4f9f-bb8f-c38060f29e9f",
+                "CaseTypeName": "Subdivision - Recombination",
+                "CategoryObjectId": 2,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "f8831767-b2a5-45e3-80ea-b9349b89b70b_9bba585e-9a30-413a-a38a-4e05f3a10ed5",
+                "CaseTypeName": "Sunday Sales",
+                "CategoryObjectId": 4,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "f8831767-b2a5-45e3-80ea-b9349b89b70b_474c7b1f-1516-43ff-8d9d-2d6998bc3a44",
+                "CaseTypeName": "Sunday Sales - Sunday Sales in conn w/",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "ac984842-313f-4db5-9d38-bef1757fe8d9_d12a99a5-fcae-4a0c-9561-db6bf9994a0d",
+                "CaseTypeName": "Transportation - Annual Trip",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "ac984842-313f-4db5-9d38-bef1757fe8d9_6cae8885-3f84-4d8d-96c1-e7c9568dd194",
+                "CaseTypeName": "Transportation - Single Trip",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PERMIT",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "a623666f-6df6-476f-8d78-3018a3310147_412c1345-9828-4cc5-b01f-f1f173ccc7bb",
+                "CaseTypeName": "Transportation and Warehousing - In Jurisdiction",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "a623666f-6df6-476f-8d78-3018a3310147_bf021940-07ed-4614-89fe-c91fd0d17f55",
+                "CaseTypeName": "Transportation and Warehousing - Out of Jurisdiction",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "d8e66043-ab72-46b0-b391-e85eefb52096_412c1345-9828-4cc5-b01f-f1f173ccc7bb",
+                "CaseTypeName": "Utilities - In Jurisdiction",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "d8e66043-ab72-46b0-b391-e85eefb52096_bf021940-07ed-4614-89fe-c91fd0d17f55",
+                "CaseTypeName": "Utilities - Out of Jurisdiction",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "82d2ae82-9909-423b-b436-da9f0cc8150c_N/A",
+                "CaseTypeName": "Variance - N/A",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "61c233b4-6613-4eb8-b039-fd5fab3dbc66_412c1345-9828-4cc5-b01f-f1f173ccc7bb",
+                "CaseTypeName": "Wholesale Trade - In Jurisdiction",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "61c233b4-6613-4eb8-b039-fd5fab3dbc66_bf021940-07ed-4614-89fe-c91fd0d17f55",
+                "CaseTypeName": "Wholesale Trade - Out of Jurisdiction",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "LICENSE",
+                "BusinessLicenseTypeModuleId": 1
+            },
+            {
+                "CaseTypeId": "a061a6b9-2bfc-4e81-bfcc-e0b22a86e2b3_985dcb8c-a41d-4f6f-b3d5-c7705d8cef7a",
+                "CaseTypeName": "Wireless Telecom Facility - Collocation",
+                "CategoryObjectId": 2,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "a061a6b9-2bfc-4e81-bfcc-e0b22a86e2b3_7aa8edde-bf62-495b-9d74-cc78dcf98563",
+                "CaseTypeName": "Wireless Telecom Facility - Combination",
+                "CategoryObjectId": 2,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "a061a6b9-2bfc-4e81-bfcc-e0b22a86e2b3_b8d2c7ea-f063-4d2d-946d-ca987ebb8f23",
+                "CaseTypeName": "Wireless Telecom Facility - Modification",
+                "CategoryObjectId": 2,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "a061a6b9-2bfc-4e81-bfcc-e0b22a86e2b3_e3536dbd-537e-4d1e-9584-77028ab17ee2",
+                "CaseTypeName": "Wireless Telecom Facility - New Facility",
+                "CategoryObjectId": 2,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "a061a6b9-2bfc-4e81-bfcc-e0b22a86e2b3_7441ec6d-ad50-4778-a80e-7a49f84535ca",
+                "CaseTypeName": "Wireless Telecom Facility - Reconstruction",
+                "CategoryObjectId": 2,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "a061a6b9-2bfc-4e81-bfcc-e0b22a86e2b3_7f211400-c746-46f3-b94a-545a8950d911",
+                "CaseTypeName": "Wireless Telecom Facility - Replacement of Facility",
+                "CategoryObjectId": 2,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "a061a6b9-2bfc-4e81-bfcc-e0b22a86e2b3_eba4580d-5cf9-4896-b71a-f67cf81af807",
+                "CaseTypeName": "Wireless Telecom Facility - Temporary Facility",
+                "CategoryObjectId": 2,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "a061a6b9-2bfc-4e81-bfcc-e0b22a86e2b3_e1d2dffb-fdd8-4bb8-a838-ee1de59fe304",
+                "CaseTypeName": "Wireless Telecommunication Facility - Collocation/Combination/Modification - Legacy",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "a061a6b9-2bfc-4e81-bfcc-e0b22a86e2b3_343410aa-cfaf-4780-a719-ad75bd0caad8",
+                "CaseTypeName": "Wireless Telecommunication Facility - Concealed - Legacy",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "a061a6b9-2bfc-4e81-bfcc-e0b22a86e2b3_88d2d4f3-a2c4-4419-b73e-6052ce83691c",
+                "CaseTypeName": "Wireless Telecommunication Facility - New Antenna Support Structure - Legacy",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "409462c3-a2d9-4bee-a5b1-560476b13120_0d0a5184-8fef-4086-9f18-b21e46e37a66",
+                "CaseTypeName": "Zoning Amendment - Map Amendment",
+                "CategoryObjectId": 2,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "409462c3-a2d9-4bee-a5b1-560476b13120_75b74c89-957e-4e9a-ab47-0f71217b3801",
+                "CaseTypeName": "Zoning Amendment - Rezoning",
+                "CategoryObjectId": 2,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "409462c3-a2d9-4bee-a5b1-560476b13120_b30cedcb-572c-432c-90d2-a9fc7798ccb9",
+                "CaseTypeName": "Zoning Amendment - Special Use",
+                "CategoryObjectId": 2,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "409462c3-a2d9-4bee-a5b1-560476b13120_198392ec-fe3d-411b-8d2d-8f8a02541c41",
+                "CaseTypeName": "Zoning Amendment - Zoning Text Amendment",
+                "CategoryObjectId": 2,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "318298ac-6370-4901-a91c-ab1e4145fdb0_4bed0301-ee54-47d5-89ce-7fb2665de19f",
+                "CaseTypeName": "Zoning Board of Appeal - Requesting a Setback or Height Variance",
+                "CategoryObjectId": 2,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "318298ac-6370-4901-a91c-ab1e4145fdb0_0146123e-46e5-42ad-9282-b74a28b896b3",
+                "CaseTypeName": "Zoning Board of Appeal - Requesting a Variance to Sign Area or Height",
+                "CategoryObjectId": 2,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "318298ac-6370-4901-a91c-ab1e4145fdb0_f5d68899-8ff3-41d6-80c4-70bfa84c7bae",
+                "CaseTypeName": "Zoning Board of Appeal - Requesting Approval to Exceed Building Coverage",
+                "CategoryObjectId": 2,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "318298ac-6370-4901-a91c-ab1e4145fdb0_010983d4-e766-4c73-9c62-0b53f42d0894",
+                "CaseTypeName": "Zoning Board of Appeal - Requesting to Expand a Nonconforning Use",
+                "CategoryObjectId": 2,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "318298ac-6370-4901-a91c-ab1e4145fdb0_a29adea2-1ffb-4e72-a09b-a7e6a85957a2",
+                "CaseTypeName": "Zoning Board of Appeal - Requesting Use of Requiring ZBA Approval",
+                "CategoryObjectId": 2,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "318298ac-6370-4901-a91c-ab1e4145fdb0_3df963e5-0eaa-4779-93c0-4fe2b9849ce0",
+                "CaseTypeName": "Zoning Board of Appeals - Appeal Decision of Zoning Administrator",
+                "CategoryObjectId": 2,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            },
+            {
+                "CaseTypeId": "8068a65b-ac5d-4c78-b808-c6773948ab88_N/A",
+                "CaseTypeName": "Zoning Confirmation - N/A",
+                "CategoryObjectId": 0,
+                "CategoryObjectName": "PLAN",
+                "BusinessLicenseTypeModuleId": null
+            }
+        ],
+        "Status": [
+            {
+                "StatusId": "none",
+                "Name": "--Select Request Status--",
+                "CategoryObjectId": 6,
+                "CategoryObjectName": "STATUS"
+            },
+            {
+                "StatusId": "none",
+                "Name": "--Select Code Case Status--",
+                "CategoryObjectId": 5,
+                "CategoryObjectName": "STATUS"
+            },
+            {
+                "StatusId": "none",
+                "Name": "--Select Inspection Status--",
+                "CategoryObjectId": 4,
+                "CategoryObjectName": "STATUS"
+            },
+            {
+                "StatusId": "none",
+                "Name": "--Select Plan Status--",
+                "CategoryObjectId": 3,
+                "CategoryObjectName": "STATUS"
+            },
+            {
+                "StatusId": "none",
+                "Name": "--Select Permit Status--",
+                "CategoryObjectId": 2,
+                "CategoryObjectName": "STATUS"
+            }
+        ],
+        "LicenseStatus": [
+            {
+                "LicenseStatusId": "none",
+                "Name": "--Select License Status--",
+                "CategoryObjectId": 10,
+                "CategoryObjectName": "LICENSESTATUS"
+            }
+        ],
+        "BusinessStatus": [
+            {
+                "BusinessStatusId": "none",
+                "Name": "--Select Business Status--",
+                "CategoryObjectId": 10,
+                "CategoryObjectName": "BUSINESSSTATUS"
+            }
+        ],
+        "BusinessTypes": [
+            {
+                "BusinessTypeId": "none",
+                "BusinessTypeName": "--Select Industry Classification-",
+                "CategoryObjectId": 10,
+                "CategoryObjectName": "BUSINESSTYPE"
+            }
+        ],
+        "CompanyTypes": [
+            {
+                "CompanyTypeId": "none",
+                "CompanyTypeName": "--Select Company Type--",
+                "CategoryObjectId": 10,
+                "CategoryObjectName": "COMPANYTYPE"
+            }
+        ],
+        "SearchFilters": [
+            {
+                "FilterValue": 1,
+                "FilterName": "All"
+            },
+            {
+                "FilterValue": 2,
+                "FilterName": "Permit"
+            },
+            {
+                "FilterValue": 3,
+                "FilterName": "Plan"
+            },
+            {
+                "FilterValue": 4,
+                "FilterName": "Inspection"
+            },
+            {
+                "FilterValue": 5,
+                "FilterName": "Code Case"
+            },
+            {
+                "FilterValue": 6,
+                "FilterName": "Request"
+            },
+            {
+                "FilterValue": 10,
+                "FilterName": "License"
+            },
+            {
+                "FilterValue": 11,
+                "FilterName": "Project"
+            }
+        ]
+    },
+    "Success": true,
+    "ErrorMessage": "",
+    "ValidationErrorMessage": "",
+    "ConcurrencyErrorMessage": "",
+    "StatusCode": 200,
+    "BrokenRules": []
+}

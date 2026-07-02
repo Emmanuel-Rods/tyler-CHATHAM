@@ -1,0 +1,100 @@
+{
+    "Result": [
+        {
+            "PermitStatusId": "85321406-0f14-49df-b0c1-f330822171fb",
+            "Name": "Applied",
+            "Description": "Application has been submitted for the project."
+        },
+        {
+            "PermitStatusId": "fa7c5ff6-7377-4f03-ac76-f91fff92626f",
+            "Name": "Approved",
+            "Description": "Permit has been issued for the project."
+        },
+        {
+            "PermitStatusId": "e6ff9342-04a2-0509-a291-7fd083faed37",
+            "Name": "Awaiting Revisions",
+            "Description": "Plans have been reviewed and need to be revised by applicant"
+        },
+        {
+            "PermitStatusId": "20f1a318-ae3d-4886-b9cd-8c0d50bc9321",
+            "Name": "Closed",
+            "Description": "Project is no longer under review."
+        },
+        {
+            "PermitStatusId": "a99088bd-b9ae-4f5e-b7cd-995dcfb12ac3",
+            "Name": "Complete",
+            "Description": "Complete.  This status means the permit work is completed, and approved."
+        },
+        {
+            "PermitStatusId": "fb9d361e-2484-4a59-a131-07547fcb44f0",
+            "Name": "Denied",
+            "Description": "Status used if the application has been denied and will not be issued"
+        },
+        {
+            "PermitStatusId": "486d9638-0665-4e42-80d7-070607fb046f",
+            "Name": "Expired",
+            "Description": "Expired.  This status is used when a permit has expired and some action is needed.  Our IAA will auto update expired permits this status.  This status DOESN'T prevent anything, a hold would be needed to do this, which our IAA will add."
+        },
+        {
+            "PermitStatusId": "dfc93764-3615-43db-95f6-733d56ea62b6",
+            "Name": "In Review",
+            "Description": "In Review.  This status is used when the permit is in plan review and not issued yet."
+        },
+        {
+            "PermitStatusId": "f8b6324d-f3b0-4efc-be19-e171ae0410d4",
+            "Name": "Issued",
+            "Description": "Issued.  This status means the permit work is in progress."
+        },
+        {
+            "PermitStatusId": "bd86d592-573d-4924-93a1-22cd7d8b1940",
+            "Name": "On Hold",
+            "Description": "On Hold.  This status is used if the permit work is on hold for some reason other than Stop Work Order which has its own status."
+        },
+        {
+            "PermitStatusId": "7427d4bd-e5fe-4147-85d0-3197310e771f",
+            "Name": "Plan Approval Expired",
+            "Description": "This status is used to delineate permits that have plans that have been approved, but the permit was never issued."
+        },
+        {
+            "PermitStatusId": "5b7f5a00-60da-4ae4-abff-70fb8707f4d9",
+            "Name": "Renewed",
+            "Description": "Renewed"
+        },
+        {
+            "PermitStatusId": "de2833ae-09cf-418b-abad-76db8f207e6a",
+            "Name": "Stop Work Order",
+            "Description": "Stop Work Order.  This status is used to identify a permit that is currently stopped due to a stop work order.  Adding the stop work order hold to a permit, will automatically update the permit status to \"Stop Work Order\""
+        },
+        {
+            "PermitStatusId": "a843010c-5b88-3ac4-50d6-1860ca4dcb84",
+            "Name": "Submitted",
+            "Description": "Application has been submitted"
+        },
+        {
+            "PermitStatusId": "3a7b84f0-4538-4a81-934f-d0ba3320af10",
+            "Name": "Submitted - Online",
+            "Description": "Submitted, Online.  This status is used as a default for online submissions that haven't had their review started yet."
+        },
+        {
+            "PermitStatusId": "719634b1-498b-4f5e-9209-6538c1b065b7",
+            "Name": "Unknown",
+            "Description": "Unknown"
+        },
+        {
+            "PermitStatusId": "b2cd9836-2368-412d-b584-40dfd4fe28c0",
+            "Name": "Void",
+            "Description": "Void.  This status should be used if the permit is no longer valid.  This status should be used instead of deleting the permit."
+        },
+        {
+            "PermitStatusId": "23a71626-52f4-41d6-bc71-cf3675bc70d6",
+            "Name": "Withdrawn",
+            "Description": "Application for permit has been withdrawn by the applicant."
+        }
+    ],
+    "Success": true,
+    "ErrorMessage": "",
+    "ValidationErrorMessage": "",
+    "ConcurrencyErrorMessage": "",
+    "StatusCode": 200,
+    "BrokenRules": []
+}
