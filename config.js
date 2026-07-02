@@ -1,22 +1,15 @@
-const base = "https://wakecountync-energovpub.tylerhost.net/apps"; // No trailing slash
+const base = "https://energov.chathamcounty.org/energov_prod"; // No trailing slash  , till self
 
 const dateOffset = 1; // 1 = yesterday
 
 // statuses that need to pulled using daily.js
-const requiredStatuses = [
-  "Issued",
-  "In Review",
-  "On Hold",
-  "Pending Approval",
-  "Submitted",
-];
+const requiredStatuses = ["Complete", "Issued"];
 
 // permit types
 const requiredSecondaryData = [
-  "Residential - New One- and Two-Family Dwelling",
-  "Commercial New Multi Family",
-  "Commercial New Building or Addition",
-  "Residential Addition",
+  "Residential - New Single Family",
+  "Residential - Addition",
+  "Commercial - New",
 ];
 
 //status that need be updated

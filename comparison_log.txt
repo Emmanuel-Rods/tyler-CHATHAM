@@ -1,0 +1,17 @@
+=== COMPARISON LOG ===
+Date: 7/2/2026, 3:45:05 PM
+
+--- NEW FILES (0) ---
+No new files found.
+
+--- CHANGED FILES (0) ---
+No changed files found.
+
+--- IDENTICAL FILES (2) ---
+[IDENTICAL] 'BLDR-0226-0384.json' is identical to the old permit_data. Skipping.
+[IDENTICAL] 'BLDR-0526-1165.json' is identical to the old permit_data. Skipping.
+
+--- WARNINGS & ERRORS (3) ---
+Ensured 'DIFF_FOLDER' directory exists.
+Loaded 2 historical records from 'Issued.json'.
+Found 3 files in 'cleaned_permits'.
